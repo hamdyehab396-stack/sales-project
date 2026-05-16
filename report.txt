@@ -1,0 +1,10 @@
+Sales Anlaysis Report
+====================
+
+Several rows contained invalid quantity values (zero or negative). Since the dataset does not include return/refund indicators, these rows were treated as invalid transactions and removed during cleaning.
+
+Cairo generates the highest revenue, indicating strong customer concentration in urban regions. Expanding marketing campaigns outside Cairo may help balance revenue distribution
+
+total reveneu: 38950.0
+best customer: Kenneth
+top product: Phone
